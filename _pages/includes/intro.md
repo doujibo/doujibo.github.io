@@ -30,7 +30,7 @@ M.E. in Environmental Engineering, College of Urban and Environmental Sciences, 
 - 2012/09 – 2016/07 · 
 B.E. in Environmental Engineering, School of Materials and Chemical Engineering, Xi’an Technological University
 
-<span style="color: blue;">**Last update: 31 March 2026**</span>  
+
 
 
 
