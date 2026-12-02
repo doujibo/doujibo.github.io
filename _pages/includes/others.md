@@ -17,7 +17,7 @@
 
 - **2026/08 · 广东、湖南**  
   为期20天的生态调查
-  Guangdong, Hunan, 20-day ecological survey.
+  Guangdong and Hunan, 20-day ecological survey.
   <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem; margin-top: 0.5rem;">
     <div><img src="/images/guangdong2026.png" alt="广东、湖南生态调查" style="width:100%; border-radius: 8px;"></div>
   </div>
@@ -47,7 +47,7 @@
   </div>
 
 - **2025/07–08 · 青海、陕西**  
-  为期40天的生态调查  Qinghai, Shaanxi, 40-day ecological survey.
+  为期40天的生态调查  Qinghai and Shaanxi, 40-day ecological survey.
   <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem; margin-top: 0.5rem;">
     <div><img src="/images/qinghai_survey.png" alt="青海生态调查" style="width:100%; border-radius: 8px;"></div>
   </div>
