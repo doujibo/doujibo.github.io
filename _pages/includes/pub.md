@@ -8,7 +8,9 @@
 ---
 
 ## 2026
-[14] **Jibo Dou**, Ruoru Xu, Jiangpeng Qiao, Xinyan Zhang, Hengyi Dai, Kankan Zhao, Tengyun Zhou, Shuyao Li, Yu Han, Yan He, Jiafeng Ding, Hangjun Zhang\*.  *Dark Evolution of Oxalate-Derived Radicals Unlocks Sustainable Decontamination via Soil Component Interactions.*  **Environmental Science & Technology** 2026, 2(12), 103788.  [DOI](https://doi.org/10.1021/acs.est.6c02428)
+[14] **Jibo Dou**, Ruoru Xu, Jiangpeng Qiao, Xinyan Zhang, Hengyi Dai, Kankan Zhao, Tengyun Zhou, Shuyao Li, Yu Han, Yan He, Jiafeng Ding, Hangjun Zhang\*.  *Dark Evolution of Oxalate-Derived Radicals Unlocks Sustainable Decontamination via Soil Component Interactions.*  **Environmental Science & Technology** 2026, 60(45): 32763–32773.  [DOI](https://doi.org/10.1021/acs.est.6c02428)
+<img src="/images/paper14_cover.png" width="150" style="margin-top: 5px;">
+
 
 [13] **Jibo Dou**\*, Xinyan Zhang, Jiangpeng Qiao, Baile Xu, Yanjie Zhu, Ruoru Xu, Yan He, Jiafeng Ding, Hangjun Zhang\*.  *Dry-surface versus aqueous photoaging of colored microplastics and their mediated co‑pollutant transformation differences.*  **Water Research** 2026, 309, 127183.  [DOI](https://doi.org/10.1016/j.watres.2026.127183)
 
